@@ -17,6 +17,7 @@ Sprint 1 (6 janvier - 12 janvier 2025)  : Projet mis en pause pendant le stage, 
 
 24 mars - 30 mars 2025 : 
 - Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
+- Répartition des tâches de corrections des retours rédigés par M. Martins.
 
 31 mars - 6 avril 2025 :
 - Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
@@ -31,9 +32,15 @@ Sprint 1 (6 janvier - 12 janvier 2025)  : Projet mis en pause pendant le stage, 
 
 5 mai - 11 mai 2025 :
 
-12 mai - 17 mai 2025 : Phase de test + correction en des retours de chacun et des résultats des tests.
+12 mai - 17 mai 2025 : Phase de test + correction en des retours de chacun et des résultats des tests / Rendu Final.
 
 
+Pendant chaque sprint, chacun de nous avons éprouvé de diverses difficultés, notamment sur les notions de Back.
+Cependant, chaque point bloquant a été levé particulièrement :
+- L'entraide collective.
+- La consultation de documentation officielle.
+- Les questions posées au référent technique M. Martins.
+- Recherche sur des forums de développeur comme Stack Overflow.
 
 
 
