@@ -21,19 +21,27 @@ Sprint 1 (6 janvier - 12 janvier 2025)  : Projet mis en pause pendant le stage, 
 - Répartition des tâches de corrections des retours rédigés par M. Martins.
 - Retard des tâches de Quentin
 
+
 31 mars - 6 avril 2025 :
 - Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
 - Retard des tâches de Quentin
+- Issues d'Adrien terminé - phase de recettage
 
 7 avril - 13 avril 2025 :
+- Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
+- Issues de Noah terminé - phase de recettage
 
 14 avril - 20 avril 2025 :
+- Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
 
 21 avril - 27 avril 2025 :
+- Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
 
 28 avril - 4 mai 2025 :
+- Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
 
 5 mai - 11 mai 2025 :
+- Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
 
 12 mai - 17 mai 2025 : Phase de test + correction en des retours de chacun et des résultats des tests / Rendu Final.
 
