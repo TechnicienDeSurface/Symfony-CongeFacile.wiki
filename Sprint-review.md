@@ -3,7 +3,7 @@ Heure de travail par personnes : 33 heures
 Heure de travail par semaine sur 14 semaines : 2 h 30 heures en moyenne
 
 Sprint 1 (6 janvier - 12 janvier 2025)  : Projet mis en pause pendant le stage, les bases ont été établies pour commencer le projet efficacement.
-                                          - Convention + architecture du projet établies
+- Convention + architecture du projet établies
                                           - Dépôt GitHub créer
                                           - Chacun a rempli ses objectifs.
 
