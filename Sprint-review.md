@@ -16,8 +16,10 @@ Sprint 1 (6 janvier - 12 janvier 2025)  : Projet mis en pause pendant le stage, 
 - Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
 
 24 mars - 30 mars 2025 : 
+- Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
 
 31 mars - 6 avril 2025 :
+- Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
 
 7 avril - 13 avril 2025 :
 
