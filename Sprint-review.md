@@ -34,14 +34,18 @@ Sprint 1 (6 janvier - 12 janvier 2025)  : Projet mis en pause pendant le stage, 
 14 avril - 20 avril 2025 :
 - Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
 
+
 21 avril - 27 avril 2025 :
 - Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
+- Phase de recettage des retours de Jeff
 
 28 avril - 4 mai 2025 :
 - Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
+- Phase de recettage des retours de Jeff
 
 5 mai - 11 mai 2025 :
 - Réunion d'équipe le lundi pour fixer les objectifs de la semaine.
+- Phase de recettage des retours de Jeff
 
 12 mai - 17 mai 2025 : Phase de test + correction en des retours de chacun et des résultats des tests / Rendu Final.
 
